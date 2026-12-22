@@ -7,6 +7,6 @@
 - `main` — главная ветка проекта.
 - `development` — проработка и дальнейшая разработка.
 
-Визуальная концепция и план работ находятся в [docs/portfolio-concept.md](https://github.com/djakuzi/spider-verse/blob/development/docs/portfolio-concept.md) в ветке `development`.
+Визуальная концепция и план работ находятся в [plan/portfolio-concept.md](https://github.com/djakuzi/spider-verse/blob/development/plan/portfolio-concept.md) в ветке `development`.
 
 Текущий этап — содержание и визуальное проектирование. Технологический стек и архитектура пока не выбраны.
